@@ -1,0 +1,7 @@
+[thresholds]
+min_holdout_floor = 4
+max_hallucination_rate = 0.0
+max_mcnemar_p = 0.05
+require_strict_win = true
+require_key_non_regression = true
+hallucination_bucket = "contradictory_missing"

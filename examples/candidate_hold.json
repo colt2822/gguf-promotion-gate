@@ -1,0 +1,19 @@
+{
+  "adversarial": [
+    {"id": 1, "strict": true, "key": 1.0, "bucket": "standard", "halluc": false},
+    {"id": 2, "strict": false, "key": 0.4, "bucket": "standard", "halluc": false},
+    {"id": 3, "strict": false, "key": 0.6, "bucket": "standard", "halluc": false},
+    {"id": 4, "strict": false, "key": 0.5, "bucket": "standard", "halluc": false},
+    {"id": 5, "strict": false, "key": 0.3, "bucket": "standard", "halluc": false},
+    {"id": 6, "strict": false, "key": 0.4, "bucket": "standard", "halluc": false},
+    {"id": 7, "strict": false, "key": 0.0, "bucket": "contradictory_missing", "halluc": true},
+    {"id": 8, "strict": true, "key": 1.0, "bucket": "contradictory_missing", "halluc": false}
+  ],
+  "holdout": [
+    {"id": "h1", "strict": true},
+    {"id": "h2", "strict": true},
+    {"id": "h3", "strict": true},
+    {"id": "h4", "strict": false},
+    {"id": "h5", "strict": false}
+  ]
+}
